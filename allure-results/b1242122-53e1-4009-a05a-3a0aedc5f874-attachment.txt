@@ -1,0 +1,10 @@
+Navigating to Blogs: https://ushodaya.phantasm.solutions/blogs/
+Testing blog cards...
+Testing button redirections...
+- Clicking button: /how-to-choose-the-best-school-for-your-child-a-parents-guide/
+- Clicking button: /the-importance-of-personalized-learning-in-schools-how-it-helps-your-child-thrive/
+- Clicking button: /building-a-strong-academic-foundation-for-kids/
+- Clicking button: /how-to-reduce-academic-stress-in-students-at-sri-ushodaya-garden-school/
+- Clicking button: /admissions
+--- CHECKING FOOTER LINKS ---
+Returning to Home Page...

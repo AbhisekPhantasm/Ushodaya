@@ -1,0 +1,8 @@
+Navigating to Academics: https://ushodaya.phantasm.solutions/academic-overview/
+Testing button redirections...
+- Clicking button: /programs
+- Clicking button: /contact-us
+- Clicking button: /programs
+- Clicking button: /admissions
+--- CHECKING FOOTER LINKS ---
+Returning to Home Page...

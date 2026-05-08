@@ -1,0 +1,12 @@
+Navigating to: https://ushodaya.phantasm.solutions/learning-facilities/
+--- PAGE WALKTHROUGH ---
+Testing button redirections...
+- Clicking button: /contact-us
+[SUCCESS] Redirected to: https://ushodaya.phantasm.solutions/contact-us/
+- Clicking button: /admissions
+[SUCCESS] Redirected to: https://ushodaya.phantasm.solutions/admissions/
+- Clicking button: /programs
+[SUCCESS] Redirected to: https://ushodaya.phantasm.solutions/programs/
+- Clicking button: /admissions
+[SUCCESS] Redirected to: https://ushodaya.phantasm.solutions/admissions/
+--- CHECKING FOOTER LINKS ---

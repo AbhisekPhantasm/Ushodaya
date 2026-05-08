@@ -1,0 +1,41 @@
+Navigating to: https://ushodaya.phantasm.solutions/
+--- SCROLLING TO FOOTER ---
+Found 19 footer links.
+- Testing Footer Link 1/19: "" -> https://www.facebook.com/sriushodayagardenschool
+  [RESULT] Currently at: https://www.facebook.com/sriushodayagardenschool
+  [SUCCESS] Link "" redirected successfully.
+- Testing Footer Link 2/19: "" -> https://www.instagram.com/sriushodaya_poranki/
+  [RESULT] Currently at: https://www.instagram.com/accounts/login/?next=%2Fsriushodaya_poranki%2F&source=omni_redirect
+  [SUCCESS] Link "" redirected successfully.
+- Testing Footer Link 3/19: "Home" -> /
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/
+  [SUCCESS] Link "Home" redirected successfully.
+- Testing Footer Link 4/19: "About Us" -> /about-us
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/about-us/
+  [SUCCESS] Link "About Us" redirected successfully.
+- Testing Footer Link 5/19: "Admissions" -> /admissions
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/admissions/
+  [SUCCESS] Link "Admissions" redirected successfully.
+- Testing Footer Link 6/19: "Academics​" -> /academics
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/academics/
+  [SUCCESS] Link "Academics​" redirected successfully.
+- Testing Footer Link 7/19: "Gallery​" -> /gallery
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/gallery/
+  [SUCCESS] Link "Gallery​" redirected successfully.
+- Testing Footer Link 8/19: "Blogs" -> /blogs
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/blogs/
+  [SUCCESS] Link "Blogs" redirected successfully.
+- Testing Footer Link 9/19: "Contact us​" -> /contact-us
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/contact-us/
+  [SUCCESS] Link "Contact us​" redirected successfully.
+- Skipping non-navigation link: "Legal Pages" (#)
+- Testing Footer Link 11/19: "Privacy and Policy" -> /privacy-policy
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/privacy-policy/
+  [SUCCESS] Link "Privacy and Policy" redirected successfully.
+- Skipping non-navigation link: "Opp Capital Hospital,Sri Ushodaya School Road, Lakshmipuram Colony, Poranki, Vijayawada, 521137, Andhra Pradesh" (#)
+- Skipping non-navigation link: "+91-7075301301" (#)
+- Skipping non-navigation link: "+91 9666582119" (#)
+- Skipping non-navigation link: "office@sriushodaya.com" (#)
+- Testing Footer Link 19/19: "Phantasm Solutions" -> https://phantasm.in
+  [RESULT] Currently at: https://ushodaya.phantasm.solutions/
+  [WARNING] Link "Phantasm Solutions" might not have redirected.

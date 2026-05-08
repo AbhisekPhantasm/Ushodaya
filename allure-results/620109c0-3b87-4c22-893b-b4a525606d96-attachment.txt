@@ -1,0 +1,14 @@
+Navigating to: https://ushodaya.phantasm.solutions/
+--- PAGE WALKTHROUGH ---
+Testing Navbar items...
+- Clicking Navbar: Academics
+- Clicking Navbar: About Us
+- Clicking Navbar: Programs
+- Clicking Navbar: Gallery
+- Clicking Navbar: Blogs
+- Clicking Navbar: Contact Us
+Testing button redirections...
+- Clicking button: /admissions
+- Clicking button: /programs
+- Clicking button: /admissions
+--- CHECKING FOOTER LINKS ---
